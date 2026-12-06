@@ -1,0 +1,12 @@
+{
+  "name": "aistudio-fallback",
+  "displayName": "AI Studio Fallback",
+  "version": "1.0.0",
+  "description": "当 Antigravity 额度耗尽时无缝接入 Google AI Studio（GEMINI_API_KEY）的本地备用工作台插件：提供侧边栏与全屏 MCP App 面板、DPAPI 加密凭据存储、工作区 Agent 工具审批以及 Stop Hook 自动上下文续接。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开 AI Studio 备用台，配置或测试 Google AI Studio API Key",
+    "把当前对话的关键上下文保存为接续快照，准备切换到 AI Studio 继续",
+    "用 AI Studio 额度帮我执行一次不消耗 Antigravity 额度的分析或任务"
+  ]
+}

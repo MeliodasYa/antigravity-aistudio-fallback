@@ -1,0 +1,11 @@
+{
+  "aistudio-quota-handoff": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python -u scripts/stop_hook.py",
+        "timeout": 10
+      }
+    ]
+  }
+}

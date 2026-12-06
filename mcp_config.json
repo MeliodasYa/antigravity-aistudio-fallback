@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "aistudio-fallback": {
+      "command": "python",
+      "args": [
+        "-u",
+        "${PLUGIN_ROOT}/scripts/mcp_server.py",
+        "--data-dir=${PLUGIN_DATA}"
+      ],
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}
