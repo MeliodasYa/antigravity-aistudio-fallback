@@ -28,7 +28,7 @@ UI_HTML_PATH = PLUGIN_ROOT / "ui" / "dist" / "app.html"
 
 APP_RESOURCE = {
     "uri": APP_URI,
-    "name": "AI Studio 备用工作台",
+    "name": "AI Studio Fallback",
     "description": "当 Antigravity 额度耗尽时，在本地直接连接 Google AI Studio 的交互式工作台。",
     "mimeType": "text/html;profile=mcp-app",
     "_meta": {"ui": {"prefersBorder": False}},
@@ -37,7 +37,7 @@ APP_RESOURCE = {
 TOOLS: list[dict[str, Any]] = [
     {
         "name": "aistudio_open_workbench",
-        "title": "AI Studio 备用台",
+        "title": "AI Studio Fallback",
         "description": (
             "打开 AI Studio Fallback 交互式工作台（支持侧边辅助面板与全屏视图）。"
             "不消耗 Antigravity 额度，可直接配置 DPAPI 加密 Key、导入中断上下文快照并在本地工作区续聊。"
@@ -46,8 +46,8 @@ TOOLS: list[dict[str, Any]] = [
             "ui": {"resourceUri": APP_URI},
             "com.google.antigravity/ui": {
                 "entrypoints": [
-                    {"type": "aux_pane", "title": "AI Studio 备用台"},
-                    {"type": "global", "title": "AI Studio 备用台"},
+                    {"type": "aux_pane", "title": "AI Studio Fallback"},
+                    {"type": "global", "title": "AI Studio Fallback"},
                 ]
             },
         },
