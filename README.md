@@ -1,5 +1,18 @@
 # AI Studio Fallback (`aistudio-fallback`)
 
+<p align="center">
+  <a href="https://github.com/MeliodasYa/antigravity-aistudio-fallback/releases/latest">
+    <img src="https://img.shields.io/github/v/release/MeliodasYa/antigravity-aistudio-fallback?label=Release&color=0071e3" alt="Latest Release" />
+  </a>
+  <a href="LICENSE">
+    <img src="https://img.shields.io/github/license/MeliodasYa/antigravity-aistudio-fallback?label=License" alt="License" />
+  </a>
+  <img src="https://img.shields.io/badge/Design-Apple%20iOS%20HIG-1d1d1f" alt="iOS HIG" />
+  <img src="https://img.shields.io/badge/Status-Experimental-ff9500" alt="Experimental" />
+</p>
+
+> **使用前提 / Note**：本插件直接调用 Google AI Studio REST API（或自定义兼容中转端点），使用前需要你自行提供有效的 Google AI Studio API Key，并确保本地网络环境可正常访问目标 API 端点。本项目目前处于实验性社区维护状态。
+
 当 Antigravity 额度用完或想分流任务到 Google AI Studio 时，直接在 Antigravity 应用内继续工作的本地插件。采用 Apple HIG **iOS 风格**交互界面，支持 Light / Dark 双主题自适应。
 
 ## 核心功能
